@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv get_stats.py get_stats_production.py get_stats_production_modelstream.py get_stats_production_modelstream_length.py subhalostatistics_v2.py scripts/)",
+      "Bash(mv streamhit.ipynb ratecalc_revised.ipynb streamhit_setup.ipynb analyze_stats.ipynb analyze_stats_erkal_galacticus.ipynb make_vedant_MWLMC_pot.ipynb notebooks/)",
+      "Bash(mv orbits/ galacticus_nodisk_alltrees_subhalos.fits galacticus_nodisk_tree1_subhalos.fits galacticus_interp.npy ics_withlmc.csv C-10.pkl GD-1.pkl streams_full_summary.fits summary_stream_orbits.fits data/)",
+      "Bash(mv Jet_frame.npy tst.npy data/)",
+      "Bash(mv *.pdf figures/)"
+    ]
+  }
+}

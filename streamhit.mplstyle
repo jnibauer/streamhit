@@ -1,0 +1,82 @@
+## streamhit.mplstyle
+## Beautiful matplotlib style with LaTeX and inward ticks on all four sides.
+
+# ── LaTeX ──────────────────────────────────────────────────────────────────
+text.usetex        : True
+text.latex.preamble: \usepackage{amsmath} \usepackage{amssymb} \usepackage{bm}
+font.family        : serif
+font.serif         : Computer Modern Roman
+mathtext.fontset   : cm
+
+# ── Figure ─────────────────────────────────────────────────────────────────
+figure.figsize     : 5.0, 4.0
+figure.dpi         : 150
+figure.facecolor   : white
+figure.edgecolor   : white
+figure.autolayout  : True
+
+# ── Axes ───────────────────────────────────────────────────────────────────
+axes.facecolor     : white
+axes.edgecolor     : black
+axes.linewidth     : 1.0
+axes.grid          : False
+axes.axisbelow     : True
+axes.labelpad      : 5.0
+axes.labelsize     : 13
+axes.titlesize     : 13
+axes.titlepad      : 8.0
+axes.spines.top    : True
+axes.spines.right  : True
+axes.prop_cycle    : cycler('color', ['2C3E7A', 'C0392B', '1A7A4A', 'E67E22', '8E44AD', '16A085', 'B7950B', '2980B9'])
+
+# ── Ticks ──────────────────────────────────────────────────────────────────
+xtick.direction    : in
+ytick.direction    : in
+xtick.top          : True
+ytick.right        : True
+xtick.major.size   : 5.5
+ytick.major.size   : 5.5
+xtick.minor.size   : 3.0
+ytick.minor.size   : 3.0
+xtick.major.width  : 0.7
+ytick.major.width  : 0.7
+xtick.minor.width  : 0.5
+ytick.minor.width  : 0.5
+xtick.major.pad    : 4.0
+ytick.major.pad    : 4.0
+xtick.labelsize    : 14
+ytick.labelsize    : 14
+xtick.minor.visible: True
+ytick.minor.visible: True
+
+# ── Lines ──────────────────────────────────────────────────────────────────
+lines.linewidth    : 1.8
+lines.markersize   : 5.5
+lines.markeredgewidth : 0.6
+
+# ── Scatter / patches ──────────────────────────────────────────────────────
+patch.linewidth    : 0.8
+patch.edgecolor    : black
+
+# ── Legend ─────────────────────────────────────────────────────────────────
+legend.frameon     : True
+legend.framealpha  : 0.9
+legend.edgecolor   : 0.7
+legend.fancybox    : False
+legend.fontsize    : 10
+legend.title_fontsize : 11
+legend.borderpad   : 0.5
+legend.labelspacing: 0.35
+legend.handlelength: 1.5
+legend.handletextpad : 0.5
+
+# ── Colormap ───────────────────────────────────────────────────────────────
+image.cmap         : viridis
+
+# ── Saving ─────────────────────────────────────────────────────────────────
+savefig.dpi        : 300
+savefig.bbox       : tight
+savefig.pad_inches : 0.05
+savefig.facecolor  : white
+savefig.edgecolor  : white
+savefig.format     : pdf
